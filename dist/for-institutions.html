@@ -3,249 +3,130 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#eef7ff">
-  <meta name="description" content="Your placement cell, off the spreadsheet. Students build real, structured resumes on LiveCV and your placement team gets a live view of who is ready.">
-  <meta property="og:title" content="For Institutions — LiveCV Placements">
-  <meta property="og:description" content="Your placement cell, off the spreadsheet. Students build real, structured resumes on LiveCV and your placement team gets a live view of who is ready.">
-  <title>For Institutions — LiveCV Placements</title>
+  <meta name="theme-color" content="#f5f6f8">
+  <meta name="description" content="A dedicated placement workspace for colleges: roster onboarding, student invitations and consent, a readiness dashboard, filtering and export, and expiring recruiter shortlists.">
+  <meta property="og:title" content="For Institutions — LiveCV">
+  <meta property="og:description" content="A dedicated placement workspace for colleges: roster onboarding, student invitations and consent, a readiness dashboard, filtering and export, and expiring recruiter shortlists.">
+  <title>For Institutions — LiveCV</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="font" href="assets/dm-sans-latin.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="motion.css">
-  <link rel="stylesheet" href="pages.css">
-  <script>if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('js-motion');</script>
-  <script src="app.js" defer></script>
-  <script src="motion.js" defer></script>
-  <script src="pages.js" defer></script>
+  <link rel="preload" as="font" href="assets/fonts/geist.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<svg class="svg-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
-<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-<symbol id="i-up" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
-<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></symbol>
-<symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4m-6 6-2 2a4 4 0 0 1-6-6l5-5a4 4 0 0 1 6 0m2 3 2-2a4 4 0 0 1 6 6l-5 5a4 4 0 0 1-6 0" transform="translate(2 0) scale(.85)"/></symbol>
-<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6"/></symbol>
-<symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V4h8v3M3 12c5 4 13 4 18 0M12 12v5"/></symbol>
-<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
-<symbol id="i-skill" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zm-9 9 9 5 9-5m-18 5 9 5 9-5"/></symbol>
-<symbol id="i-school" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM6 10v7c3 3 9 3 12 0v-7M22 8v8"/></symbol>
-<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="m8 12-2 9 6-3 6 3-2-9"/></symbol>
-<symbol id="i-goal" viewBox="0 0 24 24"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4"/><path d="m11 13 9-10m-5 1 5-1 1 5"/></symbol>
-<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 7 9-7"/></symbol>
-<symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6m3 10v-3a5 5 0 0 0-3-4"/></symbol>
-<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
-<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-<symbol id="i-location" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
-<symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></symbol>
-<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
-<symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
-
-<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-<symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h4v4h-4"/></symbol>
-<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
-<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10m6 10V4m6 16v-8m5 8H3"/></symbol>
-<symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></symbol>
-<symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
-<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12m-5-5 5 5 5-5M4 20h16"/></symbol>
-<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></symbol>
-<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
-<symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></symbol>
-<symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></symbol>
-<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol>
-<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
-<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4"/></symbol>
-<symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-1.5 1.7-2 3-2s2.5.5 3 2M14 10h4M14 13h3"/></symbol>
-<symbol id="i-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/></symbol>
-</defs></svg>
-
-<header class="site-header" id="top">
- <div class="nav-wrap container">
-  <a class="brand" href="index.html" aria-label="LiveCV home"><img src="assets/livecv-logo-original.jpeg" alt="LiveCV" width="2048" height="1152"></a>
-  <nav class="desktop-nav" aria-label="Main navigation"><span class="nav-pill" aria-hidden="true"></span><a href="index.html">Home</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="for-institutions.html" aria-current="page">For Institutions</a></nav>
-  <div class="nav-actions"><a class="login-link" href="https://livecv.dev/login" target="_blank" rel="noopener">Log in</a><a class="button button-small" href="https://livecv.dev/build" target="_blank" rel="noopener">Create your LiveCV <span aria-hidden="true">↗</span></a><button class="menu-toggle" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="ic-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="ic-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol><symbol id="ic-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol><symbol id="ic-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol><symbol id="ic-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="ic-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="ic-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="ic-chevron-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol><symbol id="ic-chevron-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol><symbol id="ic-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol><symbol id="ic-upload" viewBox="0 0 24 24"><path d="M12 15V4m-4 4 4-4 4 4"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol><symbol id="ic-download" viewBox="0 0 24 24"><path d="M12 4v11m-4-4 4 4 4-4"/><path d="M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1"/></symbol><symbol id="ic-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></symbol><symbol id="ic-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h4v4h-4z"/></symbol><symbol id="ic-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="ic-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol><symbol id="ic-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4"/></symbol><symbol id="ic-chart" viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-7M21 20H3"/></symbol><symbol id="ic-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></symbol><symbol id="ic-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol><symbol id="ic-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7.5a3.5 3.5 0 0 0 0-7h-7a3.5 3.5 0 0 1 0-7H16"/></symbol><symbol id="ic-message" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.6 9.6a2.4 2.4 0 1 1 3.4 2.2c-.6.3-1 .8-1 1.5M12 16.2h.01"/></symbol><symbol id="ic-wand" viewBox="0 0 24 24"><path d="M15 4V2M15 10V8M11 6H9M21 6h-2M17.8 3.2l-1.4 1.4M12.2 8.8l1.4-1.4"/><path d="m3 21 9.5-9.5"/></symbol><symbol id="ic-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol><symbol id="ic-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol><symbol id="ic-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol><symbol id="ic-building" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M3 21h18M8 7h4M8 11h4M8 15h4"/></symbol><symbol id="ic-graduation" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol><symbol id="ic-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="ic-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol><symbol id="ic-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="ic-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol><symbol id="ic-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol><symbol id="ic-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol><symbol id="ic-monitor" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></symbol><symbol id="ic-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></symbol><symbol id="ic-fingerprint" viewBox="0 0 24 24"><path d="M7 4.6A9 9 0 0 1 21 12"/><path d="M3 12a9 9 0 0 1 1.6-5.1"/><path d="M6.2 16.5A12 12 0 0 0 7 12a5 5 0 0 1 10 0c0 1.6-.1 3.2-.4 4.7"/><path d="M12 12c0 3-.6 6-1.8 8.6"/><path d="M15.5 19.3c.3-.9.6-1.9.8-2.9"/><path d="M3.8 15.5c.1-.5.2-1 .2-1.5"/><path d="M9 19.8c.6-1.5 1-3.1 1-4.8"/></symbol><symbol id="ic-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol><symbol id="ic-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13 7 4 4"/></symbol><symbol id="ic-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.5M8.2 13.2l7.6 4.5"/></symbol><symbol id="ic-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol><symbol id="ic-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol><symbol id="ic-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol><symbol id="ic-dashboard" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></symbol><symbol id="ic-logout" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l-5-5 5-5M5 12h12"/></symbol><symbol id="ic-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="ic-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></symbol><symbol id="ic-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></symbol><symbol id="ic-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol><symbol id="ic-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/></symbol><symbol id="ic-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol><symbol id="ic-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></symbol><symbol id="ic-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol><symbol id="ic-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/></symbol><symbol id="ic-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></symbol><symbol id="ic-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol><symbol id="ic-loader" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9"/></symbol><symbol id="ic-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M5 7l1 13h12l1-13M9 7V4h6v3"/></symbol><symbol id="ic-doc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol><symbol id="ic-pdf" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M8.5 15.5v-3h1.2a1 1 0 0 1 0 2H8.5M13 12.5v3h.8a1.5 1.5 0 0 0 0-3zM17 12.5h-1.6v3M15.4 14h1.2"/></symbol></defs></svg>
+<header class="nav" id="top">
+ <div class="nav-bar">
+  <a class="nav-logo" href="index.html" aria-label="LiveCV home"><img src="assets/livecv-logo.png" alt="LiveCV" width="902" height="216"></a>
+  <nav class="nav-links" aria-label="Main">
+   <a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+  </nav>
+  <div class="nav-actions">
+   <a class="btn btn-ghost btn-sm nav-signin" href="app/index.html">Sign in</a>
+   <a class="btn btn-primary btn-sm" href="app/builder.html">Create your resume<span class="btn-arrow"><svg class="i i-sm" aria-hidden="true"><use href="#ic-arrow-right"/></svg></span></a>
+   <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile"><svg class="i " aria-hidden="true"><use href="#ic-menu"/></svg></button>
+  </div>
  </div>
- <nav class="mobile-nav container" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="index.html">Home</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="for-institutions.html" aria-current="page">For Institutions</a><a href="cvid.html">Look up a CVID</a><a href="https://livecv.dev/login" target="_blank" rel="noopener">Log in to LiveCV ↗</a></nav>
+ <div class="nav-mobile" id="nav-mobile" hidden>
+  <a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+  <a href="for-institutions.html" aria-current="page">For Institutions</a>
+  <a href="app/index.html">Sign in</a>
+ </div>
 </header>
-
 <main id="main">
-<section class="page-hero" aria-labelledby="page-title">
- <div class="container reveal stagger">
-  <p class="eyebrow">LIVECV PLACEMENTS</p>
-  <h1 id="page-title">Your placement cell, off the spreadsheet.</h1>
-  <p class="lead">Upload your roster once. Students build real, structured resumes on LiveCV, consent to share them with you, and your placement team gets a live view of who is ready and who needs work. Shortlists reach recruiters as links that expire.</p>
-  <div class="button-row"><a class="button" href="#demo">Request a demo <svg class="icon"><use href="#i-arrow"/></svg></a><a class="button button-white" href="#flow">See how it works</a></div>
-  <figure class="figure hero-figure">
-   <div class="mock surface">
-    <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">placements.livecv.work/smit/dashboard</span></div>
-    <div class="mock-body">
-     <div class="dash-stats"><div class="stat"><small>Total students</small><strong>1,847</strong></div><div class="stat"><small>Active</small><strong>1,612</strong></div><div class="stat"><small>Invited</small><strong>235</strong></div><div class="stat"><small>Avg completeness</small><strong>74</strong></div><div class="stat"><small>Avg AI score</small><strong>68</strong></div></div>
-     <div class="dash-tools" aria-hidden="true"><span class="search-mock"><svg class="icon"><use href="#i-search"/></svg>Search students</span><span class="filter">Course: All</span><span class="filter">Batch: 2026</span><span class="filter">Status: Active</span><span class="export"><svg class="icon"><use href="#i-download"/></svg>Export XLSX</span></div>
-     <div class="table-scroll"><table class="data-table"><thead><tr><th>Name</th><th>Roll no</th><th>Course</th><th>Batch</th><th>Status</th><th>Completeness</th><th>AI</th><th>Ready</th></tr></thead><tbody><tr><td>Aarav Menon</td><td>21CS014</td><td>B.Tech CSE</td><td>2026</td><td><span class="tag">ACTIVE</span></td><td><span class="score"><i style="--v:92%"></i>92</span></td><td><span class="score"><i style="--v:88%"></i>88</span></td><td><span class="ready"><svg class="icon" aria-label="Ready"><use href="#i-check"/></svg></span></td></tr><tr><td>Sneha Varghese</td><td>21CS041</td><td>B.Tech CSE</td><td>2026</td><td><span class="tag">ACTIVE</span></td><td><span class="score"><i style="--v:88%"></i>88</span></td><td><span class="score"><i style="--v:81%"></i>81</span></td><td><span class="ready"><svg class="icon" aria-label="Ready"><use href="#i-check"/></svg></span></td></tr><tr><td>Diya Krishnan</td><td>21CS027</td><td>B.Tech CSE</td><td>2026</td><td><span class="tag">ACTIVE</span></td><td><span class="score"><i style="--v:78%"></i>78</span></td><td><span class="score"><i style="--v:71%"></i>71</span></td><td><span class="ready"><svg class="icon" aria-label="Ready"><use href="#i-check"/></svg></span></td></tr><tr><td>Fathima Rasheed</td><td>21EC022</td><td>B.Tech ECE</td><td>2026</td><td><span class="tag">ACTIVE</span></td><td><span class="score"><i style="--v:71%"></i>71</span></td><td><span class="score"><i style="--v:66%"></i>66</span></td><td><span class="ready"><svg class="icon" aria-label="Ready"><use href="#i-check"/></svg></span></td></tr><tr><td>Rohan Pillai</td><td>21EC009</td><td>B.Tech ECE</td><td>2026</td><td><span class="tag">ACTIVE</span></td><td><span class="score"><i style="--v:64%"></i>64</span></td><td>–</td><td><span class="ready"><svg class="icon" aria-label="Ready"><use href="#i-check"/></svg></span></td></tr><tr><td>Karthik Nair</td><td>21ME018</td><td>B.Tech MECH</td><td>2026</td><td><span class="tag invited">INVITED</span></td><td>–</td><td>–</td><td><span class="ready"><svg class="icon off" aria-label="Not ready"><use href="#i-circle"/></svg></span></td></tr></tbody></table></div>
-     <p class="dash-note">Showing 6 of 1,847 · scores refreshed 3:00 AM today · Ready = consented, resume submitted</p>
-    </div>
+<section class="page-hero inst-hero sky" aria-labelledby="page-title">
+ <span class="sky-glow" aria-hidden="true"></span><span class="sky-shape" aria-hidden="true"></span><svg class="sky-waves" viewBox="0 0 1440 430" preserveAspectRatio="none" aria-hidden="true"><path fill="#e0f2ff" d="M0 70C105 125 56 370 252 350c182-20 413-52 597-127s356-137 591-223v430H0Z"/><path fill="#f0f8ff" d="M0 305c119-95 262-57 367-25s183 85 375 90 316-95 436-113 169-36 262-8v181H0Z"/><path fill="#f5f6f8" d="M0 369c250-170 321-96 474-40s290 96 441 64 314-25 525-73v110H0Z"/></svg>
+ <div class="container inst-hero-grid">
+  <div>
+   <span class="eyebrow reveal">LiveCV For Institutions</span>
+   <h1 class="h1 reveal" id="page-title" style="--d:60ms">A placement workspace for colleges.</h1>
+   <p class="lead reveal" style="--d:120ms">Import your roster, invite students, track activation and consent, review readiness, and share time-limited recruiter shortlists. Students stay in control of whether their resume is visible.</p>
+   <div class="hero-ctas reveal" style="--d:180ms"><a class="btn btn-primary btn-lg" href="#demo">Request an institutional demo<span class="btn-arrow"><svg class="i i-sm" aria-hidden="true"><use href="#ic-arrow-right"/></svg></span></a><a class="btn btn-light btn-lg" href="app/institution.html">View the placement workspace</a></div>
+  </div>
+  <div class="inst-preview card reveal" style="--d:220ms" aria-label="Sample placement dashboard">
+   <div class="inst-stats"><div><span class="small">Total students</span><b>240</b></div><div><span class="small">Active</span><b>198</b></div><div><span class="small">Invited</span><b>42</b></div><div><span class="small">Avg completeness</span><b>76%</b></div><div><span class="small">Advisory score</span><b>71</b></div></div>
+   <div class="inst-rows"><div><span class="avatar">AM</span><b>Aditi Menon</b><span class="small">B.Tech CSE</span><span class="chip green">Consented</span><span class="meter"><i style="--v:92%"></i><span class="small">92%</span></span></div><div><span class="avatar">RK</span><b>Rahul Kumar</b><span class="small">B.Tech ECE</span><span class="chip green">Consented</span><span class="meter"><i style="--v:74%"></i><span class="small">74%</span></span></div><div><span class="avatar">SN</span><b>Sara Nair</b><span class="small">MBA</span><span class="chip amber">Invited</span><span class="meter"><span class="small">—</span></span></div><div><span class="avatar">VJ</span><b>Vikram Joshi</b><span class="small">B.Tech ME</span><span class="chip grey">Not now</span><span class="meter"><span class="small">—</span></span></div></div>
+   <p class="small">Sample data. Resume details stay hidden until a student consents.</p>
+  </div>
+ </div>
+</section>
+<section class="section section-tight" id="flow" aria-labelledby="flow-title">
+ <div class="container">
+  <div class="section-head reveal"><span class="eyebrow">How it works</span><h2 class="h2" id="flow-title">From roster to recruiter shortlist.</h2><p class="lead">A separate, institution-scoped workspace connected to student-facing LiveCV.</p></div>
+  <div class="stepper reveal" data-stepper>
+   <div class="stepper-list" role="tablist" aria-label="How the placement workspace works">
+    <button class="step" type="button" role="tab" id="istep-1" aria-controls="istep-panel-1" aria-selected="true" tabindex="0"><span class="step-num">1</span><span class="step-copy"><b>Set up and invite officers</b><span>We set up your institution and you invite placement officers into a workspace scoped to your students only.</span></span><span class="step-bar"><i></i></span></button>
+    <button class="step" type="button" role="tab" id="istep-2" aria-controls="istep-panel-2" aria-selected="false" tabindex="-1"><span class="step-num">2</span><span class="step-copy"><b>Import your roster</b><span>Upload CSV or XLSX, paste rows or add students one by one. Preview and fix validation errors before importing.</span></span><span class="step-bar"><i></i></span></button>
+    <button class="step" type="button" role="tab" id="istep-3" aria-controls="istep-panel-3" aria-selected="false" tabindex="-1"><span class="step-num">3</span><span class="step-copy"><b>Invite students and collect consent</b><span>Students see which institution is asking and what it can see, then choose Allow or Not now. They can consent later or withdraw.</span></span><span class="step-bar"><i></i></span></button>
+    <button class="step" type="button" role="tab" id="istep-4" aria-controls="istep-panel-4" aria-selected="false" tabindex="-1"><span class="step-num">4</span><span class="step-copy"><b>Review readiness</b><span>Track activation, consent, resume completeness and an advisory score that is for coaching only, never for gating drives.</span></span><span class="step-bar"><i></i></span></button>
+    <button class="step" type="button" role="tab" id="istep-5" aria-controls="istep-panel-5" aria-selected="false" tabindex="-1"><span class="step-num">5</span><span class="step-copy"><b>Filter, export and shortlist</b><span>Filter by course, batch, status or score, export the rows to XLSX, or share a recruiter shortlist that expires.</span></span><span class="step-bar"><i></i></span></button>
    </div>
-   <figcaption class="illustrative">Illustrative. Students, roll numbers and scores are fabricated.</figcaption>
-  </figure>
- </div>
-</section>
-
-<section class="section" id="flow" aria-labelledby="flow-title">
- <div class="container">
-  <div class="section-heading centered reveal stagger"><p class="eyebrow">HOW IT WORKS</p><h2 id="flow-title">Six steps, start to placed.</h2><p>It walks itself. Pick any step to stop it and look around.</p></div>
-  <div class="flow reveal" data-flow>
-   <div class="flow-steps" role="tablist" aria-label="Six steps, start to placed" aria-orientation="vertical">
-    <button class="flow-step surface" type="button" role="tab" id="flow-tab-1" aria-controls="flow-panel-1" aria-selected="true" tabindex="0"><span class="card-num">01</span><small>LIVECV</small><strong>We set your institution up</strong></button>
-    <button class="flow-step surface" type="button" role="tab" id="flow-tab-2" aria-controls="flow-panel-2" aria-selected="false" tabindex="-1"><span class="card-num">02</span><small>YOU</small><strong>You upload the roster</strong></button>
-    <button class="flow-step surface" type="button" role="tab" id="flow-tab-3" aria-controls="flow-panel-3" aria-selected="false" tabindex="-1"><span class="card-num">03</span><small>STUDENT</small><strong>Students are invited and consent</strong></button>
-    <button class="flow-step surface" type="button" role="tab" id="flow-tab-4" aria-controls="flow-panel-4" aria-selected="false" tabindex="-1"><span class="card-num">04</span><small>YOU</small><strong>You watch the roster fill in</strong></button>
-    <button class="flow-step surface" type="button" role="tab" id="flow-tab-5" aria-controls="flow-panel-5" aria-selected="false" tabindex="-1"><span class="card-num">05</span><small>YOU</small><strong>You shortlist and export</strong></button>
-    <button class="flow-step surface" type="button" role="tab" id="flow-tab-6" aria-controls="flow-panel-6" aria-selected="false" tabindex="-1"><span class="card-num">06</span><small>RECRUITER</small><strong>Recruiters open a link that expires</strong></button>
+   <div class="stepper-stage">
+    <div class="step-panel" role="tabpanel" id="istep-panel-1" aria-labelledby="istep-1"><div class="mini mini-dash"><div class="mini-gid"><svg class="i " aria-hidden="true"><use href="#ic-building"/></svg><div><span class="label">Institution</span><b>Your College</b></div><span class="live-pill">Active</span></div><div class="mini-row"><svg class="i i-sm" aria-hidden="true"><use href="#ic-user"/></svg><span>Placement officer · Invited</span></div><div class="mini-row"><svg class="i i-sm" aria-hidden="true"><use href="#ic-user"/></svg><span>Placement officer · Active</span></div></div></div>
+    <div class="step-panel" role="tabpanel" id="istep-panel-2" aria-labelledby="istep-2" hidden><div class="mini mini-start"><div class="mini-options"><div class="mini-option on"><svg class="i " aria-hidden="true"><use href="#ic-upload"/></svg><b>Upload CSV / XLSX</b><span>roster_2026.xlsx</span><span class="mini-progress"><i></i></span><span class="mini-note">238 rows valid · 2 need fixing</span></div><div class="mini-option"><svg class="i " aria-hidden="true"><use href="#ic-table"/></svg><b>Paste or add</b><span>One at a time</span></div></div></div></div>
+    <div class="step-panel" role="tabpanel" id="istep-panel-3" aria-labelledby="istep-3" hidden><div class="mini mini-consent"><span class="label">Request from Your College</span><b>Your college would like to see your placement resume and readiness indicators.</b><div class="mini-consent-btns"><span class="btn btn-primary btn-sm">Allow</span><span class="btn btn-light btn-sm">Not now</span></div><span class="small">You can change this later in settings.</span></div></div>
+    <div class="step-panel" role="tabpanel" id="istep-panel-4" aria-labelledby="istep-4" hidden><div class="mini mini-dash"><div class="mini-row"><svg class="i i-sm" aria-hidden="true"><use href="#ic-user"/></svg><span>Aditi Menon</span><span class="meter"><i style="--v:92%"></i><span class="small">92%</span></span></div><div class="mini-row"><svg class="i i-sm" aria-hidden="true"><use href="#ic-user"/></svg><span>Rahul Kumar</span><span class="meter"><i style="--v:74%"></i><span class="small">74%</span></span></div><div class="mini-row"><svg class="i i-sm" aria-hidden="true"><use href="#ic-user"/></svg><span>Sara Nair</span><span class="meter"><i style="--v:58%"></i><span class="small">58%</span></span></div><span class="small">Advisory only · for coaching</span></div></div>
+    <div class="step-panel" role="tabpanel" id="istep-panel-5" aria-labelledby="istep-5" hidden><div class="mini mini-output"><div class="mini-choice"><svg class="i " aria-hidden="true"><use href="#ic-download"/></svg><b>Export XLSX</b><span>Filtered rows</span></div><div class="mini-choice on"><svg class="i " aria-hidden="true"><use href="#ic-link"/></svg><b>Recruiter shortlist</b><span>Expires in 14 days</span></div><div class="mini-live"><div><span class="label">Shortlist link</span><b class="mono">livecv.work/s/7h2k-9q</b><span class="chip amber">Re-checks consent on open</span></div></div></div></div>
    </div>
-   <div class="flow-panel surface" role="tabpanel" id="flow-panel-1" aria-labelledby="flow-tab-1"><span class="card-kicker">STEP 01 · LIVECV</span><h3>We set your institution up</h3><p>We create your institution with a seat count dated to your academic year, then invite your placement officers by email. Each one lands in a portal scoped to your students only — nobody sees another college's roster.</p>
-     <div class="mock surface">
-      <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">livecv.work/admin/institutions/smit</span></div>
-      <div class="mock-body">
-       <div class="pipeline-head"><strong>Saint Mary's Institute of Technology</strong><span class="status">Active</span></div>
-       <small style="font-size:12px;color:#647990">Academic year 2025–26</small>
-       <div class="inst-facts"><span>Seats<strong>2,000</strong></span><span>Officer accounts<strong>3</strong></span></div>
-       <div class="officer"><span>Priya Thomas</span><small>priya.t@smit.edu</small><span class="status">Active</span></div>
-       <div class="officer"><span>Manoj Kurian</span><small>manoj.k@smit.edu</small><span class="status">Active</span></div>
-       <div class="officer"><span>Anu Jacob</span><small>anu.j@smit.edu</small><span class="status pending">Invited</span></div>
-      </div>
-     </div></div>
-   <div class="flow-panel surface" role="tabpanel" id="flow-panel-2" aria-labelledby="flow-tab-2" hidden><span class="card-kicker">STEP 02 · YOU</span><h3>You upload the roster</h3><p>A CSV or XLSX of up to 2,000 students, or paste rows straight in. Download the template if you would rather not guess the format. Students who already have a LiveCV account are linked, not duplicated.</p></div>
-   <div class="flow-panel surface" role="tabpanel" id="flow-panel-3" aria-labelledby="flow-tab-3" hidden><span class="card-kicker">STEP 03 · STUDENT</span><h3>Students are invited and consent</h3><p>Each student gets an email, activates their account, and gives versioned consent before anything of theirs is visible to you.</p></div>
-   <div class="flow-panel surface" role="tabpanel" id="flow-panel-4" aria-labelledby="flow-tab-4" hidden><span class="card-kicker">STEP 04 · YOU</span><h3>You watch the roster fill in</h3><p>Completeness and an advisory quality score per student, refreshed nightly. Open any consenting student to see exactly which sections are still thin.</p></div>
-   <div class="flow-panel surface" role="tabpanel" id="flow-panel-5" aria-labelledby="flow-tab-5" hidden><span class="card-kicker">STEP 05 · YOU</span><h3>You shortlist and export</h3><p>Filter by batch, course or score, then export exactly the rows you filtered to XLSX. Columns derived from a resume come back blank for a student who has not consented.</p></div>
-   <div class="flow-panel surface" role="tabpanel" id="flow-panel-6" aria-labelledby="flow-tab-6" hidden><span class="card-kicker">STEP 06 · RECRUITER</span><h3>Recruiters open a link that expires</h3><p>Share a shortlist as a link that lasts 7, 14 or 30 days, revocable at any time, that re-checks every student's consent each time it is opened.</p></div>
   </div>
+  <p class="small center-cta"><span class="pending">To confirm</span> Roster size, duplicate matching and shortlist expiry options are being confirmed with engineering.</p>
  </div>
 </section>
-
-<section class="section section-ice" aria-labelledby="available-title">
+<section class="section section-tight" aria-labelledby="consent-title">
  <div class="container">
-  <div class="section-heading centered reveal stagger"><p class="eyebrow">AVAILABLE NOW</p><h2 id="available-title">What your placement cell gets on day one.</h2></div>
- <div class="card-grid cols-4 reveal stagger">
-  <article class="info-card surface"><span class="icon-circle"><svg class="icon"><use href="#i-upload"/></svg></span><h3>Roster onboarding</h3><p>CSV, XLSX, bulk paste or one at a time, with a downloadable template. Students who already have a LiveCV account are linked, not duplicated.</p></article>
-  <article class="info-card surface"><span class="icon-circle"><svg class="icon"><use href="#i-lock"/></svg></span><h3>Institution-scoped access</h3><p>Your officers see your students. The boundary is enforced on every request, not just hidden in the interface.</p></article>
-  <article class="info-card surface"><span class="icon-circle"><svg class="icon"><use href="#i-shield"/></svg></span><h3>Versioned consent</h3><p>Students consent per institution, see exactly what it covers, and can withdraw in one click.</p></article>
-  <article class="info-card surface"><span class="icon-circle"><svg class="icon"><use href="#i-chart"/></svg></span><h3>Quality dashboard</h3><p>Per-student completeness and an advisory score, with cohort averages and filters for batch, course and enrolment status.</p></article>
-  <article class="info-card surface"><span class="icon-circle"><svg class="icon"><use href="#i-eye"/></svg></span><h3>Live resume view</h3><p>Open any consenting student's designated placement resume as they authored it, not a stale attachment.</p></article>
-  <article class="info-card surface"><span class="icon-circle"><svg class="icon"><use href="#i-table"/></svg></span><h3>Filtered XLSX export</h3><p>Export exactly the rows you filtered or selected. Columns derived from a student's resume are blank unless that student consented.</p></article>
-  <article class="info-card surface"><span class="icon-circle"><svg class="icon"><use href="#i-link"/></svg></span><h3>Expiring shortlist links</h3><p>Send recruiters a link with a 7, 14 or 30 day life that re-checks consent on every open and can be revoked instantly.</p></article>
-  <article class="info-card surface"><span class="icon-circle"><svg class="icon"><use href="#i-receipt"/></svg></span><h3>Seat tracking and GST invoices</h3><p>Seat usage against your agreement, with invoices you can print for your accounts department.</p></article>
- </div>
- </div>
-</section>
-
-<section class="section" aria-labelledby="roadmap-title">
- <div class="container">
-  <div class="section-heading centered reveal stagger"><p class="eyebrow">ON THE ROADMAP</p><h2 id="roadmap-title">What we are building next.</h2><p>Not built yet. We would rather tell you that now than on the demo call.</p></div>
- <div class="card-grid cols-4 reveal stagger">
-  <article class="info-card surface roadmap"><span class="icon-circle"><svg class="icon"><use href="#i-calendar"/></svg></span><h3>Campus drives</h3><p>Post a drive, students apply with a frozen snapshot of their resume, you see the applicants.</p></article>
-  <article class="info-card surface roadmap"><span class="icon-circle"><svg class="icon"><use href="#i-check"/></svg></span><h3>Resume review and sign-off</h3><p>Send a resume back with a note, approve it when it is ready, in bulk.</p></article>
-  <article class="info-card surface roadmap"><span class="icon-circle"><svg class="icon"><use href="#i-award"/></svg></span><h3>Placement outcome recording</h3><p>Record offers and packages against each student, and generate your placement report from them.</p></article>
-  <article class="info-card surface roadmap"><span class="icon-circle"><svg class="icon"><use href="#i-grid"/></svg></span><h3>Application tracker</h3><p>One view of where every student stands across every drive.</p></article>
- </div>
- </div>
-</section>
-
-<section class="section section-soft" data-color-switch aria-labelledby="consent-title">
- <div class="container">
-  <div class="section-heading centered reveal stagger"><p class="eyebrow">CONSENT</p><h2 id="consent-title">Built so the student says yes first.</h2><p>Indian placement cells hold a lot of student data and carry the risk personally. Consent here is a mechanism, not a checkbox.</p></div>
- <div class="card-grid cols-2 reveal stagger">
-  <article class="info-card surface"><span class="card-num">01</span><h3>Opt in, not opt out</h3><p>A student's resume is invisible to your team until they consent, per institution, against a specific version of the terms.</p></article>
-  <article class="info-card surface"><span class="card-num">02</span><h3>Withdrawal actually works</h3><p>A student who withdraws disappears from live shortlist links immediately. Exports you already downloaded are yours to handle, and we say so in the interface rather than pretending otherwise.</p></article>
-  <article class="info-card surface"><span class="card-num">03</span><h3>Consent-gated exports</h3><p>Columns derived from a resume come back blank for a non-consenting student. The row still appears, marked, so nothing silently vanishes from your count.</p></article>
-  <article class="info-card surface"><span class="card-num">04</span><h3>Checked on every open, not once</h3><p>A shortlist link re-resolves consent, enrolment and expiry each time a recruiter opens it. A link sent last week reflects the student's decision today.</p></article>
- </div>
- </div>
-</section>
-
-<section class="section" aria-labelledby="students-title">
- <div class="container split">
-  <div class="section-copy reveal stagger">
-   <h2 id="students-title">What your students get.</h2>
-   <p>Every student on your roster gets a permanent LiveCV profile: a Global ID and live resume links they keep for life, free, after they graduate and after your agreement with us ends. They choose which resume you see and can change it whenever they like.</p>
-   <div class="chip-row"><span class="chip">Permanent Global ID</span><span class="chip">Live resume links</span><span class="chip">Theirs after graduation</span></div>
+  <div class="section-head reveal"><span class="eyebrow">Consent and continuity</span><h2 class="h2" id="consent-title">Students say yes first.</h2><p class="lead">Resume details and resume-derived metrics stay hidden until a student consents.</p></div>
+  <div class="benefit-grid">
+   <div class="benefit reveal" style="--d:0ms"><span class="tile-icon"><svg class="i " aria-hidden="true"><use href="#ic-shield"/></svg></span><b>Clear request</b><span class="small">Students see which institution is asking and what information it requests.</span></div>
+   <div class="benefit reveal" style="--d:60ms"><span class="tile-icon"><svg class="i " aria-hidden="true"><use href="#ic-refresh"/></svg></span><b>Change any time</b><span class="small">Students can consent later or withdraw. Withdrawal removes resume-derived data from the live dashboard and future exports.</span></div>
+   <div class="benefit reveal" style="--d:120ms"><span class="tile-icon"><svg class="i " aria-hidden="true"><use href="#ic-table"/></svg></span><b>Marked, never hidden</b><span class="small">Students who do not consent stay on the roster; their consent-gated fields export blank and the row is marked.</span></div>
+   <div class="benefit reveal" style="--d:180ms"><span class="tile-icon"><svg class="i " aria-hidden="true"><use href="#ic-fingerprint"/></svg></span><b>Theirs for life</b><span class="small">Students keep their Global ID and live resume links for free, after graduation and after the agreement ends.</span></div>
   </div>
-  <div class="demo surface reveal" data-consent-demo data-consent="on" style="--delay:120ms">
-   <div class="demo-head"><div><span class="card-kicker">TRY IT: FATHIMA WITHDRAWS CONSENT.</span><h3>One student, three places it lands.</h3></div><button class="button button-small" type="button" data-consent-toggle aria-pressed="false">Withdraw consent</button></div>
-   <div class="demo-grid">
-    <div class="demo-table table-scroll"><table class="data-table"><thead><tr><th>Name</th><th>Roll no</th><th>Course</th><th>Batch</th><th>Status</th><th>Completeness</th><th>AI</th><th>Ready</th></tr></thead><tbody><tr><td>Aarav Menon</td><td>21CS014</td><td>B.Tech CSE</td><td>2026</td><td><span class="tag">ACTIVE</span></td><td><span class="score"><i style="--v:92%"></i>92</span></td><td><span class="score"><i style="--v:88%"></i>88</span></td><td><span class="ready"><svg class="icon" aria-label="Ready"><use href="#i-check"/></svg></span></td></tr><tr><td>Sneha Varghese</td><td>21CS041</td><td>B.Tech CSE</td><td>2026</td><td><span class="tag">ACTIVE</span></td><td><span class="score"><i style="--v:88%"></i>88</span></td><td><span class="score"><i style="--v:81%"></i>81</span></td><td><span class="ready"><svg class="icon" aria-label="Ready"><use href="#i-check"/></svg></span></td></tr><tr><td>Diya Krishnan</td><td>21CS027</td><td>B.Tech CSE</td><td>2026</td><td><span class="tag">ACTIVE</span></td><td><span class="score"><i style="--v:78%"></i>78</span></td><td><span class="score"><i style="--v:71%"></i>71</span></td><td><span class="ready"><svg class="icon" aria-label="Ready"><use href="#i-check"/></svg></span></td></tr><tr data-consent-row><td>Fathima Rasheed</td><td>21EC022</td><td>B.Tech ECE</td><td>2026</td><td><span class="when-on"><span class="tag">ACTIVE</span></span><span class="when-off"><span class="tag no-consent">NO CONSENT</span></span></td><td><span class="when-on"><span class="score"><i style="--v:71%"></i>71</span></span><span class="when-off">–</span></td><td><span class="when-on"><span class="score"><i style="--v:66%"></i>66</span></span><span class="when-off">–</span></td><td><span class="ready"><svg class="icon" aria-label="Ready"><use href="#i-check"/></svg></span></td></tr></tbody></table></div>
-    <div aria-live="polite"><strong>Your next XLSX export</strong><code><span class="when-on">Fathima Rasheed,21EC022,66,livecv.work/r/21ec022</span><span class="when-off">Fathima Rasheed,21EC022,—,—</span></code><p><span class="when-on">Full row, because consent is on.</span><span class="when-off">Row still there, marked. Resume-derived columns blank.</span></p></div>
-    <div aria-live="polite"><strong>Live shortlist links</strong><p style="font-size:15px;color:#102641;margin-top:8px"><span class="when-on">Visible in 3 live links</span><span class="when-off">Removed from 3 live links</span></p><p><span class="when-on">Re-checked every time a recruiter opens one.</span><span class="when-off">Immediately, including links a recruiter already has open.</span></p></div>
+  <div class="roadmap-row reveal"><span class="label">On the roadmap · planned</span><span class="chip grey"><svg class="i i-sm" aria-hidden="true"><use href="#ic-clock"/></svg>Campus drives</span><span class="chip grey"><svg class="i i-sm" aria-hidden="true"><use href="#ic-clock"/></svg>Resume review and sign-off</span><span class="chip grey"><svg class="i i-sm" aria-hidden="true"><use href="#ic-clock"/></svg>Placement outcome recording</span><span class="chip grey"><svg class="i i-sm" aria-hidden="true"><use href="#ic-clock"/></svg>Application tracker</span></div>
+ </div>
+</section>
+<section class="section section-tight" id="demo" aria-labelledby="demo-title">
+ <div class="container faq-layout">
+  <form class="contact-form card reveal" id="demo-form">
+   <span class="eyebrow">Get started</span>
+   <h2 class="h3" id="demo-title">Request an institutional demo.</h2>
+   <div class="form-grid">
+    <div class="field"><label for="d-name">Full name</label><input class="input" id="d-name" name="name" autocomplete="name" required></div>
+    <div class="field"><label for="d-email">Work email</label><input class="input" id="d-email" name="email" type="email" autocomplete="email" required></div>
+    <div class="field"><label for="d-inst">Institution</label><input class="input" id="d-inst" name="institution" autocomplete="organization" required></div>
+    <div class="field"><label for="d-size">Approx. students</label><input class="input" id="d-size" name="students" type="number" min="1" inputmode="numeric" required></div>
    </div>
-   <p class="demo-note">Exports you already downloaded are yours to handle. We say so here rather than pretending otherwise.</p>
-  </div>
+   <div class="form-foot"><button class="btn btn-primary" type="submit">Request a demo<span class="btn-arrow"><svg class="i i-sm" aria-hidden="true"><use href="#ic-arrow-right"/></svg></span></button><p class="hint">Opens your email app, addressed to partners@livecv.work.</p></div>
+  </form>
+  <div><span class="eyebrow reveal">Institution FAQs</span><div class="acc">
+   <details open><summary>Who owns the student data?<span class="acc-icon" aria-hidden="true"></span></summary><div class="acc-body">The roster you upload is yours. The resume is the student’s. Information derived from a resume, such as a completeness or quality score, is computed under that student’s consent and stops appearing in your dashboard and exports if they withdraw it.</div></details>
+   <details><summary>What if a student refuses to consent?<span class="acc-icon" aria-hidden="true"></span></summary><div class="acc-body">They stay on your roster and still count against your seats. Their resume will not open and their quality columns export blank, with the row marked. They can consent later at any time.</div></details>
+   <details><summary>Do students have to pay?<span class="acc-icon" aria-hidden="true"></span></summary><div class="acc-body">No. Every student on your roster keeps a permanent Global ID and live resume links for life, at no cost, including after graduation and after your agreement ends. Other agreement benefits apply while they are enrolled.</div></details>
+   <details><summary>What happens at the end of the academic year?<span class="acc-icon" aria-hidden="true"></span></summary><div class="acc-body">Nothing automatic. The institution removes the batch that has graduated when ready. Nobody loses their LiveCV account or identity when the batch is removed.</div></details>
+   <details><summary>Is the quality score used to decide who gets placed?<span class="acc-icon" aria-hidden="true"></span></summary><div class="acc-body">No. It is advisory, to help students see where to improve and officers know whom to coach. It does not gate anyone from a drive.</div></details>
+   <details><summary>How long does it take to get a college running?<span class="acc-icon" aria-hidden="true"></span></summary><div class="acc-body">Roster upload itself takes minutes. The main variable is how quickly students activate their accounts and consent, which the dashboard makes visible.</div></details>
+   <details><summary>Can we try it before committing?<span class="acc-icon" aria-hidden="true"></span></summary><div class="acc-body">Yes. The pilot lets the institution try the workflow before committing. Ask for a demo to discuss an arrangement that fits your batch size.</div></details>
+  </div></div>
  </div>
-</section>
-
-<section class="section section-ice" aria-labelledby="inst-pricing-title">
- <div class="container">
-  <div class="prose reveal stagger">
-   <p class="eyebrow">PRICING</p>
-   <h2 id="inst-pricing-title">One agreement, one invoice.</h2>
-   <p>Pilot colleges start free while we get your roster on and your officers comfortable.</p>
-   <p>After that it is a flat annual fee for the institution, sized to your seat count, invoiced against your PO with a GST invoice. No per-student billing to reconcile.</p>
-   <p>Students never pay for anything their placement cell needs them to do.</p>
-  </div>
- </div>
-</section>
-
-<section class="section" id="demo" aria-labelledby="demo-title">
- <div class="container split">
-  <div class="section-copy reveal stagger">
-   <p class="eyebrow">GET STARTED</p>
-   <h2 id="demo-title">Talk to us about your campus.</h2>
-   <p>Tell us a little about your institution and we will set up a walkthrough with your placement team.</p>
-  </div>
-  <div class="form-card surface reveal" style="--delay:120ms">
-   <form id="demo-form" class="form-grid">
-    <div class="field"><label for="demo-first">First name</label><input id="demo-first" name="firstName" autocomplete="given-name" placeholder="Jane" required></div>
-    <div class="field"><label for="demo-last">Last name</label><input id="demo-last" name="lastName" autocomplete="family-name" placeholder="Smith" required></div>
-    <div class="field full"><label for="demo-email">Work email</label><input id="demo-email" name="email" type="email" autocomplete="email" placeholder="jane@college.edu" required></div>
-    <div class="field full"><label for="demo-institution">Institution name</label><input id="demo-institution" name="institution" autocomplete="organization" placeholder="Your College" required></div>
-    <div class="field"><label for="demo-role">Your role</label><input id="demo-role" name="role" autocomplete="organization-title" placeholder="Placement Officer" required></div>
-    <div class="field"><label for="demo-students">Approx. students</label><input id="demo-students" name="students" type="number" min="1" inputmode="numeric" placeholder="200" required></div>
-    <div class="field full"><label for="demo-message">Anything else</label><textarea id="demo-message" name="message" placeholder="Tell us more about your placement needs"></textarea></div>
-    <div class="form-actions"><button class="button" type="submit">Request a demo <svg class="icon"><use href="#i-arrow"/></svg></button><p class="form-note">We use this only to contact you about LiveCV Placements. Opens your email app with your request to partners@livecv.work.</p></div>
-   </form>
-  </div>
- </div>
-</section>
-
-<section class="section section-soft" aria-labelledby="inst-faq-title">
- <div class="container">
-  <div class="section-heading centered reveal stagger"><h2 id="inst-faq-title">Frequently asked questions</h2></div>
-  <div class="faq-list reveal stagger">
-   <details class="surface"><summary>Who owns the student data?<span aria-hidden="true"></span></summary><p>The roster you upload is yours. The resume is the student's. Anything we derive from a resume, like a completeness or quality score, is computed under that student's consent and stops appearing in your dashboard and exports if they withdraw it.</p></details>
-   <details class="surface"><summary>What if a student refuses to consent?<span aria-hidden="true"></span></summary><p>They stay on your roster and still count against your seats. Their resume will not open and their quality columns export blank, with the row marked so you can see the gap rather than wondering where they went. They can consent later at any time.</p></details>
-   <details class="surface"><summary>Do students have to pay?<span aria-hidden="true"></span></summary><p>No. Every student on your roster keeps a permanent Global ID and live resume links for life, at no cost, including after they graduate and after your agreement with us ends. Whatever else your agreement grants applies while they are enrolled.</p></details>
-   <details class="surface"><summary>What happens at the end of the academic year?<span aria-hidden="true"></span></summary><p>Nothing automatic. We never suspend an institution or remove students on our own. When you are ready, you remove the batch that has graduated. Nobody loses their account or their identity when you do.</p></details>
-   <details class="surface"><summary>Is the quality score used to decide who gets placed?<span aria-hidden="true"></span></summary><p>No. It is advisory, and it exists so a student knows where to improve and an officer knows who to coach. It does not gate anyone from a drive, and we would not ship a single model call as a gate on someone's career.</p></details>
-   <details class="surface"><summary>How long does it take to get a college running?<span aria-hidden="true"></span></summary><p>The roster upload itself takes minutes. Realistically the time is students activating and consenting, which is why the dashboard shows you that funnel from day one.</p></details>
-   <details class="surface"><summary>Can we try it before committing?<span aria-hidden="true"></span></summary><p>Yes, that is what the pilot is for. Ask for a demo and we will talk about the shape that fits your batch size.</p></details>
-  </div>
- </div>
-</section>
-
-<section class="final-cta section" aria-labelledby="final-title">
- <div class="container centered reveal stagger">
-  <p class="eyebrow">ONE GID. ONE IDENTITY. ONE SOURCE OF TRUTH.</p>
-  <h2 id="final-title">One resume. One source of truth.</h2>
-  <p class="closing-sub">The era of static resumes is over. Give every student a live identity they keep for life.</p>
-  <div class="button-row"><a class="button" href="#demo">Request a demo <svg class="icon"><use href="#i-arrow"/></svg></a><a class="button button-white" href="https://placements.livecv.dev" target="_blank" rel="noopener">Placements Page <svg class="icon"><use href="#i-up"/></svg></a></div>
- </div>
- <svg class="footer-waves" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path fill="#cfeaff" d="M0 52c95-17 247 236 387 202S659 95 898 141 1264 201 1440 0v300H0Z"/><path fill="#e6f4ff" d="M0 154c220-199 317 193 527 112s250-147 451-55 309-98 462-74v163H0Z"/><path fill="#f6fbff" d="M0 190c196-21 241 121 541 50S977 363 1440 192v108H0Z"/></svg>
 </section>
 </main>
-
-<footer class="site-footer"><div class="container footer-grid reveal stagger"><div class="footer-brand"><a class="brand" href="#top" aria-label="LiveCV home"><img src="assets/livecv-logo-original.jpeg" alt="LiveCV" width="2048" height="1152" loading="lazy"></a><p>Your career. Your story. One identity.</p></div><div><h3>Product</h3><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="cvid.html">Look up a CVID</a><a href="https://livecv.dev/build" target="_blank" rel="noopener">Builder ↗</a></div><div><h3>Company</h3><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="for-institutions.html">For Institutions</a><a href="https://placements.livecv.dev" target="_blank" rel="noopener">Placements Page ↗</a></div><div><h3>Legal</h3><button data-dialog="privacy">Privacy</button><button data-dialog="terms">Terms</button></div><div class="footer-note"><p>© 2026 LiveCV</p><small>Design concept · Illustrative profiles</small><a class="back-top" href="#top">Back to top ↑</a></div></div></footer>
-
-<dialog id="site-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Close dialog">×</button><div id="dialog-content"></div></dialog>
-<div class="toast" role="status" aria-live="polite" id="toast"></div>
-<noscript><p class="noscript-note">Navigation and builder links work without JavaScript. Enable JavaScript to explore interactive profile examples.</p></noscript>
+<footer class="footer">
+ <div class="container footer-grid">
+  <div class="footer-brand">
+   <a class="nav-logo" href="index.html" aria-label="LiveCV home"><img src="assets/livecv-logo.png" alt="LiveCV" width="902" height="216" loading="lazy"></a>
+   <p>Your career is bigger than a resume.</p>
+   <p class="small">Support: <a href="mailto:support@livecv.work">support@livecv.work</a> <span class="pending">To confirm</span></p>
+  </div>
+  <nav aria-label="Product"><h3 class="label">Product</h3><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="for-institutions.html">For Institutions</a><a href="app/builder.html">Create your resume</a></nav>
+  <nav aria-label="Company"><h3 class="label">Company</h3><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="app/index.html">Sign in</a></nav>
+  <nav aria-label="Legal"><h3 class="label">Legal</h3><button type="button" data-legal="Terms of Service">Terms</button><button type="button" data-legal="Privacy Policy">Privacy</button><button type="button" data-legal="Cookie Policy">Cookies</button></nav>
+ </div>
+ <div class="container footer-bottom"><span>© 2026 LiveCV</span><span>Prices, policies and some answers are marked pending until approved.</span></div>
+</footer>
+<script src="js/vendor/qrcode.js" defer></script>
+<script src="js/vendor/lenis.min.js" defer></script>
+<script src="js/core.js" defer></script>
+<script src="js/site.js" defer></script>
 </body>
 </html>

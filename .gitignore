@@ -5,3 +5,6 @@ dist-original/
 Thumbs.db
 desktop.ini
 .DS_Store
+video/node_modules/
+video/out/
+video/.tmp/
