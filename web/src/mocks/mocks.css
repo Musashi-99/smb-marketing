@@ -1,0 +1,65 @@
+/* Product screens drawn in code. Sample data: Northline Stores. */
+.m{font:400 13px/1.4 var(--font);color:var(--ink);text-align:left;letter-spacing:-.005em}
+.m *{box-sizing:border-box;margin:0;padding:0}
+.m .mono{font-family:var(--mono)}
+.m small{font-size:11px;color:var(--muted)}
+.win{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.bar{display:flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-bottom:1px solid var(--line);background:#fafbfc}
+.m .bar{padding:0 14px}
+.bar i{width:9px;height:9px;border-radius:50%;background:#d9dde4}
+.m .bar span{margin-left:12px;font:500 11px var(--mono);color:var(--muted)}
+.m .bar em{margin-left:auto;font:500 10px var(--mono);color:var(--faint);text-transform:uppercase;letter-spacing:.1em}
+.app{display:flex}
+.m .side{width:52px;flex:none;border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 0;background:#fbfcfd}
+.side b{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;color:var(--faint)}
+.side b.on{background:var(--blue);color:#fff}
+.m .pane{flex:1;min-width:0;padding:18px}
+.row{display:flex;align-items:center;gap:10px}
+.between{justify-content:space-between}
+.grid{display:grid;gap:10px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.m .card,.m.card{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;min-width:0}
+.m h5{font-size:17px;letter-spacing:-.03em;font-weight:600}
+.m h6{font-size:12px;font-weight:600;margin-bottom:8px}
+.kpi b{display:block;font-size:21px;letter-spacing:-.04em;font-weight:600;margin-top:2px;white-space:nowrap}
+.m .kpi.hot{background:var(--blue);border-color:var(--blue);color:#fff}.m .kpi.hot small{color:#cfe0ff}
+.m .chip{display:inline-flex;align-items:center;gap:5px;border-radius:99px;padding:3px 9px;font-size:11px;font-weight:500;background:var(--bg-2);color:var(--ink-2);white-space:nowrap}
+.m .chip.blue{background:var(--blue-50);color:var(--blue)}.m .chip.green{background:var(--green-50);color:#067647}.m .chip.amber{background:var(--amber-50);color:var(--amber)}.m .chip.red{background:var(--red-50);color:#d92d20}.m .chip.solid{background:var(--blue);color:#fff}
+.m .btn-m{display:flex;justify-content:center;align-items:center;gap:6px;height:36px;border-radius:99px;background:var(--blue);color:#fff;font-weight:600;font-size:12.5px;padding:0 16px;white-space:nowrap}
+.m .btn-m.ghost{background:var(--bg-2);color:var(--ink)}
+.m .li{display:flex;align-items:center;gap:10px;padding:7px 0;border-top:1px solid var(--line)}
+.li>:last-child{margin-left:auto}
+.m table{width:100%;border-collapse:collapse;font-size:12px}
+.m th{font:500 10px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+.m td{padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.m td.n,.m th.n{text-align:right}
+.m tr.low{background:var(--amber-50)}.m tr.crit{background:var(--red-50)}
+.m .thumb{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;flex:none;background:linear-gradient(140deg,var(--blue-50),var(--blue-100));font-size:15px}
+.m .prod{border:1px solid var(--line);border-radius:12px;padding:8px;transition:.25s;min-width:0}
+.prod .ph{height:62px;border-radius:8px;display:grid;place-items:center;font-size:30px;margin-bottom:7px;background:linear-gradient(150deg,#f2f6ff,#dfeaff)}
+.m .prod.on{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-100)}
+.prod b{display:block;font-weight:500;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tot{display:flex;justify-content:space-between;color:var(--muted);padding:2px 0;gap:12px}
+.m .tot.big{color:var(--ink);font-size:20px;font-weight:600;letter-spacing:-.03em;padding-top:8px}
+.m.paper{background:#fff;padding:18px 16px 26px;font:500 11px/1.7 var(--mono);box-shadow:var(--shadow);border-radius:4px 4px 0 0;
+ -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 7px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/14px 7px repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - 7px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/14px 7px repeat-x}
+.m.paper hr{border:0;border-top:1px dashed #cbd2dc;margin:7px 0}
+.paper .c{text-align:center}
+.m.paper .tot{color:var(--ink)}
+.m .qrbox{width:96px;height:96px;margin:6px auto}
+.m.phone{width:250px;flex:none;border:8px solid var(--night);border-radius:34px;overflow:hidden;background:#fff;box-shadow:var(--shadow-lg)}
+.m .scr{padding:16px 14px;min-height:420px}
+.m .drop{border:1.5px dashed #b9cdf5;background:var(--blue-50);border-radius:14px;padding:22px 10px;text-align:center}
+.m .file{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:9px;background:#fff}
+.prog{height:5px;border-radius:9px;background:var(--bg-2);overflow:hidden}
+.prog i{display:block;height:100%;background:var(--blue)}
+.m .bill{background:#fffdf8;border:1px solid var(--line);border-radius:8px;padding:14px;font:500 10.5px/1.9 var(--mono)}
+.m .hl{background:var(--blue-100);border-radius:4px;box-shadow:0 0 0 2px var(--blue-100)}
+.m .field{border:1px solid var(--line);border-radius:8px;padding:6px 10px;transition:.3s;background:#fff}
+.field b{display:block;font-weight:500}
+.m .field.on{border-color:var(--blue);background:var(--blue-50)}
+.m .kan{background:var(--bg);border-radius:12px;padding:8px;min-height:150px}
+.m .ord{background:#fff;border:1px solid var(--blue);border-radius:10px;padding:9px;box-shadow:var(--shadow)}
+.m.overlay{position:absolute;inset:0;background:#0b12205c;display:grid;place-items:center;border-radius:18px}
+.m .modal{background:#fff;border-radius:16px;padding:20px;width:300px;box-shadow:var(--shadow-lg)}
+.m .input{border:1px solid var(--line);border-radius:8px;padding:9px 11px;margin:6px 0 10px;font:600 16px var(--mono)}
