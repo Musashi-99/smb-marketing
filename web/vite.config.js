@@ -5,7 +5,7 @@ export default defineConfig({
   base: './',
   plugins: [react()],
   build: {
-    outDir: '../dist', emptyOutDir: true, chunkSizeWarningLimit: 900,
+    outDir: process.env.VERCEL ? 'dist' : '../dist', emptyOutDir: true, chunkSizeWarningLimit: 900,
     rollupOptions: { output: { manualChunks: { three: ['three'], motion: ['framer-motion'] } } },
   },
 });
